@@ -30,9 +30,9 @@
       "sameAs": ["https://rauldespachante.com.br/", "https://www.instagram.com/rauldespachante"],
       "logo": "{{SITE}}/img/logo.webp",
       "image": "{{SITE}}/img/raul.webp",
-      "telephone": "+55-11-98106-2025",
+      "telephone": "{{TEL_LD}}",
       "priceRange": "$$",
-      "address": { "@type": "PostalAddress", "addressLocality": "Itu", "addressRegion": "SP", "addressCountry": "BR" },
+      "address": {{ADDRESS_LD}},
       "areaServed": [
         { "@type": "City", "name": "Itu" }, { "@type": "City", "name": "Salto" },
         { "@type": "City", "name": "Cabreúva" }, { "@type": "City", "name": "Porto Feliz" },
@@ -266,7 +266,7 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="https://rauldespachante.com.br/"><img src="{{LOGO}}" alt="Raul Despachante, despachante em Itu" width="554" height="150"></a>
-    <a class="top-wa" href="#atendimento">{{WA_ICON}}<span class="num">11 98106-2025</span><span class="lbl">WhatsApp</span></a>
+    <a class="top-wa" href="#atendimento">{{WA_ICON}}<span class="num">{{TEL_SHORT}}</span><span class="lbl">WhatsApp</span></a>
   </div>
 </header>
 
@@ -540,7 +540,8 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
     <div>
       <span class="foot-logo"><img data-copy=".brand img" alt="Raul Despachante" width="554" height="150"></span>
       <p>Despachante em Itu/SP · Atendimento online em Itu e região</p>
-      <p>WhatsApp: <a href="#atendimento">(11) 98106-2025</a></p>
+      <p>WhatsApp: <a href="#atendimento">{{TEL_DISPLAY}}</a></p>
+      {{ADDRESS_HTML}}
     </div>
     <div>
       <h3>Serviços</h3>
@@ -556,7 +557,7 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
   </div>
 </footer>
 
-<a class="fab" id="fab" href="https://wa.me/5511981062025" target="_blank" rel="noopener" aria-label="Falar com o Raul no WhatsApp">{{WA_ICON}}<span class="fab-label">Fale com o Raul</span></a>
+<a class="fab" id="fab" href="https://wa.me/{{TEL_E164}}" target="_blank" rel="noopener" aria-label="Falar com o Raul no WhatsApp">{{WA_ICON}}<span class="fab-label">Fale com o Raul</span></a>
 
 <dialog id="privacy" aria-labelledby="privacyTitle">
   <div class="dlg">
@@ -578,7 +579,7 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
   "use strict";
 
   var CONFIG = {
-    whatsapp: "5511981062025",
+    whatsapp: "{{TEL_E164}}",
     // Fase 2: URL do webhook (n8n/Make). Vazio = só abre o WhatsApp.
     webhookUrl: ""
   };

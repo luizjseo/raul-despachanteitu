@@ -9,7 +9,7 @@ Página estática em arquivo único (`index.html`, ~113 KB, com logo, boneco e f
 - **Placa**: aceita a antiga (`ABC-1234`) e a Mercosul (`ABC1D23`), com máscara e reconhecimento do tipo.
 - **Renavam**: 11 dígitos com DV por módulo 11 (pesos 3,2,9,8,7,6,5,4,3,2). Renavam antigo de 9 dígitos é completado com `00`. Rejeita sequências repetidas (`00000000000`).
 - **Ajuda "Onde encontro meu Renavam?"**: esquema do CRLV com o campo destacado, passo a passo no app Carteira Digital de Trânsito, e lembrete de que também aparece no boleto do IPVA e no ATPV.
-- **Envio**: abre `wa.me/5511981062025` com a mensagem pronta:
+- **Envio**: abre o `wa.me` do número configurado em `_src/build.py` com a mensagem pronta:
 
   ```
   Olá, Raul! Vim pelo site e quero atendimento.
@@ -27,6 +27,8 @@ Página estática em arquivo único (`index.html`, ~113 KB, com logo, boneco e f
 - **SEO local**: title/description, Open Graph, JSON-LD `LocalBusiness`.
 
 ## Como editar
+
+**Telefone e endereço** ficam no topo de `_src/build.py` (`TELEFONE` e `ENDERECO`). Hoje o telefone é o de teste (11) 92579-0130; o do Raul é (11) 98106-2025.
 
 O conteúdo fica em `_src/index.template.html`. Depois de editar, rode:
 
