@@ -68,7 +68,9 @@ Alternativa sem mexer na hospedagem: Netlify, Cloudflare Pages ou GitHub Pages, 
 
 ## Revisar com o Raul antes de publicar
 
-- [ ] Endereço completo, CEP e horário: entram no `LocalBusiness` e no rodapé, e precisam ser idênticos ao Perfil da Empresa no Google (NAP)
+- [x] Endereço: Av. da Paz Universal, 2031, Cidade Nova, Itu/SP, CEP 13308-000 (tirado da página de contato do site atual)
+- [ ] Horário de atendimento, e conferir se o endereço está idêntico ao Perfil da Empresa no Google (NAP)
+- [ ] Trocar o WhatsApp de teste pelo do Raul antes de divulgar
 - [ ] Conferir com o Raul os fatos dos textos (prazos de 30 dias da transferência, regras do IPVA e do licenciamento em SP)
 - [ ] O boneco foi recortado do flyer. Se houver o arquivo original em alta (PNG sem fundo), trocar `img/raul.webp` e embutir de novo no `index.html`
 - [ ] Notas dos serviços ANTT e certificado digital (o que o Raul pede no primeiro contato)
