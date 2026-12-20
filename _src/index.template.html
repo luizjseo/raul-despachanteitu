@@ -145,6 +145,8 @@ details.help[open] summary{border-bottom:1px solid var(--line)}
 .btn-wa:active{transform:translateY(1px)}
 .wa-ico{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center}
 .wa-ico svg{width:20px;height:20px}
+.sent{background:#eaf7ef;border:1px solid #bfe5cc;border-radius:12px;padding:12px;margin-top:12px}
+.sent p{margin:0 0 10px;font-size:14px}
 .fineprint{font-size:12px;color:var(--muted);text-align:center;margin:10px 0 0}
 .form-error{display:none;background:#fdecea;color:var(--err);border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:12px}
 .form-error.show{display:block}
@@ -377,6 +379,10 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
         </div>
 
         <button type="submit" class="btn btn-wa"><span class="wa-ico">{{WA_ICON}}</span>Enviar pelo WhatsApp</button>
+        <div class="sent" id="sent" hidden role="status">
+          <p><b>Mensagem pronta!</b> Se o WhatsApp não abriu sozinho, toque abaixo.</p>
+          <a class="btn btn-wa" id="sentLink" href="#" target="_blank" rel="noopener"><span class="wa-ico">{{WA_ICON}}</span>Abrir o WhatsApp</a>
+        </div>
         <p class="fineprint">Seus dados vão só para a conversa com o Raul. Nada fica salvo nesta página.</p>
       </form>
     </div>
@@ -750,8 +756,12 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: "lead_whatsapp", servico: dados.servico_id, placa_tipo: dados.placa_tipo, origem: dados.origem });
 
-    var w = window.open(url, "_blank", "noopener");
-    if (!w) location.href = url;
+    // Link visível para quando o navegador bloqueia a abertura automática
+    $("sentLink").href = url;
+    $("sent").hidden = false;
+    var w = null;
+    try { w = window.open(url, "_blank", "noopener"); } catch (err) {}
+    if (!w) $("sentLink").focus();
   });
 
   var fab = $("fab");
