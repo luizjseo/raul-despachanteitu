@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Despachante em Itu/SP: Licenciamento, IPVA e Multas | Raul Despachante</title>
+<meta name="description" content="Raul Despachante, despachante em Itu/SP com atendimento online pelo WhatsApp. Licenciamento 2026, IPVA, consulta de multas, transferência de veículo e CNH, sem fila.">
+<meta name="theme-color" content="#01285f">
+<link rel="canonical" href="{{SITE}}/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Raul Despachante">
+<meta property="og:title" content="Despachante em Itu/SP | Raul Despachante">
+<meta property="og:description" content="Licenciamento, IPVA, multas, transferência e CNH com um despachante de Itu. Atendimento online pelo WhatsApp.">
+<meta property="og:url" content="{{SITE}}/">
+<meta property="og:image" content="{{SITE}}/img/raul.webp">
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="Itu">
+<link rel="icon" type="image/png" href="{{FAVICON}}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "{{SITE}}/#empresa",
+      "name": "Raul Despachante",
+      "description": "Despachante em Itu/SP: licenciamento, IPVA, consulta de multas, transferência de veículo, CNH, ANTT e certificado digital, com atendimento online pelo WhatsApp.",
+      "url": "{{SITE}}/",
+      "sameAs": ["https://rauldespachante.com.br/", "https://www.instagram.com/rauldespachante"],
+      "logo": "{{SITE}}/img/logo.webp",
+      "image": "{{SITE}}/img/raul.webp",
+      "telephone": "+55-11-98106-2025",
+      "priceRange": "$$",
+      "address": { "@type": "PostalAddress", "addressLocality": "Itu", "addressRegion": "SP", "addressCountry": "BR" },
+      "areaServed": [
+        { "@type": "City", "name": "Itu" }, { "@type": "City", "name": "Salto" },
+        { "@type": "City", "name": "Cabreúva" }, { "@type": "City", "name": "Porto Feliz" },
+        { "@type": "State", "name": "São Paulo" }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços de despachante",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Licenciamento de veículo (CRLV-e)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "IPVA: consulta, pagamento e IPVA atrasado" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consulta de multas e recursos" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transferência de veículo" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consulta de débitos e restrições do veículo" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Renovação e 2ª via de CNH" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Primeiro emplacamento" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Registro na ANTT (RNTRC)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Certificado digital e-CPF e e-CNPJ" } }
+        ]
+      }
+    },
+    {{FAQ_JSONLD}}
+  ]
+}
+</script>
+<style>
+:root{
+  --navy:#252e7d; --navy-2:#01285f; --navy-3:#0a3d7c; --ink:#1b2140; --muted:#5a6178;
+  --line:#dde2ee; --bg:#f4f7fd; --card:#fff; --amber:#f9dd54; --amber-2:#f2c618; --amber-soft:#fffbe3;
+  --green:#1f9d55; --green-2:#17834a; --wa:#25d366; --err:#c0392b; --ok:#1f9d55;
+  --r:14px; --shadow:0 10px 30px rgba(1,40,95,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--navy)}
+img{max-width:100%;height:auto}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+:focus-visible{outline:3px solid var(--amber-2);outline-offset:2px}
+.display{font-weight:900;font-style:italic;letter-spacing:-.015em}
+
+/* Topo */
+.top{background:#fff;border-bottom:4px solid var(--amber);position:relative;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex}
+.brand img{height:40px;width:auto;display:block}
+.top-wa{display:flex;align-items:center;gap:6px;color:var(--navy);text-decoration:none;font-size:15px;font-weight:800;font-style:italic;background:var(--amber);padding:8px 14px;border-radius:999px;white-space:nowrap;box-shadow:inset 0 -2px 0 var(--amber-2)}
+.top-wa svg{width:18px;height:18px;color:var(--green)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--navy-2) 0%,var(--navy-3) 55%,var(--navy) 100%);color:#fff;padding:22px 0 0}
+.hero::before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(249,221,84,.16),rgba(249,221,84,0) 65%)}
+.hero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-1px;height:110px;background:var(--bg);border-top:10px solid var(--amber);border-radius:50% 50% 0 0/100% 100% 0 0;transform:rotate(-2deg);transform-origin:left bottom}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;gap:0}
+.pill{align-self:flex-start;display:inline-block;background:var(--amber);color:var(--navy);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:800;font-style:italic}
+.hero h1{font-size:clamp(30px,8.2vw,50px);line-height:1.04;margin:10px 0 10px}
+.hero h1 em{display:block;font-style:italic;color:var(--amber);font-size:.78em;line-height:1.1;margin-top:4px}
+.lead{margin:0 0 6px;font-size:16px;opacity:.94;max-width:34em}
+.lead strong{color:#fff}
+.trust{display:none;list-style:none;margin:14px 0 0;padding:0;font-size:15px}
+.trust li{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+
+/* Raul + balão */
+.raul-say{display:flex;align-items:flex-end;gap:10px;position:relative}
+.raul-say img{flex:none;display:block;filter:drop-shadow(0 10px 16px rgba(0,0,0,.35))}
+.bubble{position:relative;align-self:flex-start;background:#fff;color:var(--ink);border-radius:16px;padding:10px 14px;font-size:14px;line-height:1.4;box-shadow:var(--shadow);margin:0}
+.bubble b{color:var(--navy);font-style:italic}
+.bubble::before{content:"";position:absolute;left:-9px;top:18px;border:10px solid transparent;border-left:0;border-right-color:#fff}
+.hero .raul-say{margin:8px 0 -96px;padding-left:4px}
+.hero .raul-say img{width:104px}
+.hero .bubble{margin-top:34px;max-width:230px}
+
+/* Formulário */
+.card{position:relative;z-index:3;background:var(--card);color:var(--ink);border-radius:var(--r);box-shadow:var(--shadow);padding:20px;border-top:6px solid var(--amber);margin-bottom:34px}
+.card h2{margin:0 0 4px;font-size:22px;color:var(--navy)}
+.card .sub{margin:0 0 16px;color:var(--muted);font-size:14px}
+.field{margin-bottom:14px}
+.field label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+.opt{font-weight:400;color:var(--muted)}
+input[type=text],select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);appearance:none;-webkit-appearance:none}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235a6178' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+input:focus,select:focus,textarea:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 3px rgba(37,46,125,.15)}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.06em;text-transform:uppercase}
+.mono::placeholder{text-transform:none;letter-spacing:0;font-family:system-ui,sans-serif}
+.field.invalid input,.field.invalid select{border-color:var(--err)}
+.field.valid input{border-color:var(--ok)}
+.msg{font-size:13px;margin-top:6px}
+.field.invalid .msg{color:var(--err)}
+.field.valid .msg{color:var(--ok)}
+.hint{font-size:13px;color:var(--muted);margin-top:6px}
+.row2{display:grid;gap:0 12px}
+.note{background:var(--amber-soft);border:1px solid #f3e29a;border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:14px}
+details.help{margin-top:2px;border:1px solid var(--line);border-radius:10px;background:#fafbfe}
+details.help summary{cursor:pointer;padding:10px 12px;font-size:14px;font-weight:600;color:var(--navy);list-style:none;display:flex;align-items:center;gap:8px}
+details.help summary::-webkit-details-marker{display:none}
+details.help summary::before{content:"?";flex:none;width:20px;height:20px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:12px}
+details.help[open] summary{border-bottom:1px solid var(--line)}
+.help-body{padding:12px;font-size:14px}
+.help-body h3{font-size:14px;margin:12px 0 4px}
+.help-body h3:first-child{margin-top:0}
+.help-body ol{margin:4px 0 0;padding-left:20px}
+.crlv{display:block;margin:10px 0 4px;border-radius:8px;border:1px solid var(--line);background:#fff}
+.field label.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;font-weight:400;color:var(--muted);margin:6px 0 4px}
+.consent input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--navy)}
+.field.invalid .consent{color:var(--err)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;border-radius:12px;padding:14px 18px;font:inherit;font-weight:900;font-style:italic;font-size:18px;cursor:pointer;text-decoration:none}
+.btn-wa{background:var(--green);color:#fff;box-shadow:inset 0 -3px 0 var(--green-2),0 6px 16px rgba(31,157,85,.3)}
+.btn-wa:hover{background:var(--green-2)}
+.btn-wa:active{transform:translateY(1px)}
+.wa-ico{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center}
+.wa-ico svg{width:20px;height:20px}
+.fineprint{font-size:12px;color:var(--muted);text-align:center;margin:10px 0 0}
+.form-error{display:none;background:#fdecea;color:var(--err);border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:12px}
+.form-error.show{display:block}
+
+/* Seções */
+section.block{padding:44px 0}
+section.block h2{font-size:clamp(25px,6vw,36px);line-height:1.12;margin:0 0 10px;color:var(--navy)}
+.intro{color:var(--muted);margin:0 0 24px;max-width:46em}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 16px 64px;position:relative;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--amber);font-weight:900;font-style:italic;display:grid;place-items:center;box-shadow:0 0 0 3px var(--amber)}
+.steps h3{font-size:16px;margin:0 0 2px}
+.steps p{margin:0;color:var(--muted);font-size:15px}
+
+.svc-main{display:grid;gap:14px;margin-bottom:14px}
+.svc{background:#fff;border:1px solid var(--line);border-left:6px solid var(--amber);border-radius:var(--r);padding:18px;display:flex;flex-direction:column}
+.svc h3{margin:0 0 6px;color:var(--navy);font-size:20px;line-height:1.2}
+.svc p{margin:0 0 10px;color:#3d4460;font-size:15px}
+.svc ul{margin:0 0 14px;padding-left:20px;font-size:15px;color:#3d4460}
+.svc li{margin-bottom:3px}
+.svc .go{margin-top:auto;align-self:flex-start;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:9px 16px;font:inherit;font-size:14px;font-weight:800;font-style:italic;cursor:pointer}
+.svc .go:hover{background:var(--navy-2)}
+.svc-more{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.svc-more .svc{padding:14px}
+.svc-more h3{font-size:16px}
+.svc-more p{font-size:14px;margin-bottom:10px}
+.svc-more .go{padding:7px 12px;font-size:13px}
+
+.explain{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.explain p{margin:0 0 12px}
+.explain p:last-child{margin:0}
+
+.about{background:linear-gradient(160deg,var(--navy-2),var(--navy) 80%);color:#fff;padding-bottom:0!important;border-bottom:8px solid var(--amber);overflow:hidden}
+.about h2{color:#fff!important}
+.about p{opacity:.94;margin:0 0 12px}
+.about-grid{display:grid;gap:22px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px}
+.fact b{display:block;color:var(--amber);font-style:italic}
+.fact span{font-size:13px;opacity:.9}
+.about .raul-say{justify-content:center}
+.about .raul-say img{width:128px;margin-bottom:-2px}
+.about .bubble{margin-top:28px;max-width:250px;font-size:15px}
+
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+.faq summary{cursor:pointer;padding:14px 44px 14px 16px;position:relative;list-style:none}
+.faq summary h3{display:inline;font-size:16px;margin:0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:16px;top:10px;font-size:24px;color:var(--navy)}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{padding:0 16px 14px;color:#3d4460}
+.faq .ans p{margin:0}
+
+.cta-band{background:var(--amber);padding:30px 0;text-align:center}
+.cta-band h2{margin:0 0 6px;color:var(--navy);font-size:clamp(22px,5vw,30px)}
+.cta-band p{margin:0 0 16px;color:var(--navy)}
+.cta-band .btn{max-width:380px;margin:0 auto}
+
+footer{background:var(--navy-2);color:#cfd8e6;font-size:14px;padding:28px 0 96px}
+footer a{color:#fff}
+footer .cols{display:grid;gap:18px}
+footer h3{color:#fff;font-size:15px;margin:0 0 6px}
+footer p{margin:0 0 4px}
+.foot-logo{display:inline-block;background:#fff;border-radius:12px;padding:8px 12px;margin-bottom:10px}
+.foot-logo img{height:34px;width:auto;display:block}
+.linklike{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+.consent .linklike{color:var(--navy)}
+
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;display:flex;align-items:center;gap:8px;background:var(--wa);color:#073b1d;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 16px 12px 12px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;transition:opacity .2s,transform .2s}
+.fab svg{width:28px;height:28px;color:#fff}
+.fab.away{opacity:0;transform:translateY(20px);pointer-events:none}
+
+dialog{border:0;border-radius:var(--r);padding:0;max-width:560px;width:calc(100% - 32px);box-shadow:var(--shadow)}
+dialog::backdrop{background:rgba(1,40,95,.55)}
+.dlg{padding:20px;font-size:15px}
+.dlg h2{margin:0 0 10px;color:var(--navy);font-size:20px}
+.dlg ul{padding-left:20px}
+.dlg .btn{background:var(--navy);color:#fff;margin-top:10px;font-size:16px}
+
+@media (max-width:420px){
+  .fab-label{display:none} .fab{padding:12px}
+  .brand img{height:32px} .top-wa{font-size:13px;padding:7px 11px} .top-wa .num{display:none}
+}
+@media (min-width:421px){ .top-wa .lbl{display:none} }
+@media (min-width:700px){
+  .row2{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .svc-main{grid-template-columns:repeat(3,1fr)}
+  .svc-more{grid-template-columns:repeat(3,1fr)}
+  .hero .raul-say img{width:130px}
+  .hero .raul-say{margin-bottom:-110px}
+  .about .raul-say img{width:170px}
+}
+@media (min-width:960px){
+  .hero{padding:40px 0 0}
+  .hero::after{height:140px}
+  .hero-grid{grid-template-columns:1.12fr 1fr;gap:40px;align-items:stretch}
+  .hero-copy{display:flex;flex-direction:column;padding-top:18px}
+  .lead{font-size:18px}
+  .trust{display:block}
+  .hero .raul-say{margin:auto 0 0;padding:20px 0 0}
+  .hero .raul-say img{width:190px}
+  .hero .bubble{margin-top:46px;max-width:260px;font-size:15px}
+  .card{margin-bottom:64px}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .about-grid{grid-template-columns:1.25fr 1fr;align-items:end}
+  .about-text{padding-bottom:44px}
+  .about .raul-say{justify-content:flex-start}
+  .about .raul-say img{width:220px}
+  footer .cols{grid-template-columns:2fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="https://rauldespachante.com.br/"><img src="{{LOGO}}" alt="Raul Despachante, despachante em Itu" width="554" height="150"></a>
+    <a class="top-wa" href="#atendimento">{{WA_ICON}}<span class="num">11 98106-2025</span><span class="lbl">WhatsApp</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="atendimento">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="pill">Despachante online · Itu/SP</span>
+      <h1 class="display">Despachante em Itu <em>sem fila e sem dor de cabeça</em></h1>
+      <p class="lead"><strong>Licenciamento, IPVA, multas e transferência de veículo</strong> resolvidos por um despachante de Itu, online pelo WhatsApp.</p>
+      <ul class="trust">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f9dd54" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Atendimento humano, direto com o Raul</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f9dd54" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Itu, Salto, Cabreúva, Porto Feliz e região</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f9dd54" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Orçamento sem compromisso</li>
+      </ul>
+      <div class="raul-say">
+        <img id="raulImg" src="{{RAUL}}" alt="Raul, o despachante de Itu, fazendo sinal de positivo" width="325" height="790" fetchpriority="high">
+        <p class="bubble"><b>Oi, eu sou o Raul!</b> Me conta o que você precisa que eu resolvo pra você.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="display">Fale com o despachante</h2>
+      <p class="sub">Leva menos de 1 minuto. Ao enviar, o WhatsApp abre com a mensagem pronta.</p>
+
+      <form id="lead" novalidate>
+        <div class="form-error" id="formError" role="alert"></div>
+
+        <div class="field" data-field="nome">
+          <label for="nome">Seu nome</label>
+          <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?" required maxlength="60">
+          <div class="msg" aria-live="polite"></div>
+        </div>
+
+        <div class="field" data-field="servico">
+          <label for="servico">Do que você precisa?</label>
+          <select id="servico" name="servico" required>
+            <option value="">Escolha um serviço</option>
+            <option value="licenciamento">Licenciamento (CRLV)</option>
+            <option value="ipva">IPVA</option>
+            <option value="multas">Consulta de multas</option>
+            <option value="transferencia">Transferência de veículo</option>
+            <option value="debitos">Consulta de débitos do veículo</option>
+            <option value="emplacamento">1º emplacamento (0 km)</option>
+            <option value="cnh">CNH (habilitação)</option>
+            <option value="antt">ANTT (RNTRC)</option>
+            <option value="certificado">Certificado digital</option>
+          </select>
+          <div class="msg" aria-live="polite"></div>
+        </div>
+
+        <div class="note" id="noteNoVehicle" hidden></div>
+
+        <div id="vehicle">
+          <div class="row2">
+            <div class="field" data-field="placa">
+              <label for="placa">Placa</label>
+              <input type="text" id="placa" name="placa" class="mono" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABC1D23" maxlength="8">
+              <div class="msg" aria-live="polite"></div>
+              <div class="hint">Placa antiga (ABC-1234) ou Mercosul (ABC1D23).</div>
+            </div>
+            <div class="field" data-field="renavam">
+              <label for="renavam">Renavam</label>
+              <input type="text" id="renavam" name="renavam" class="mono" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="11 dígitos" maxlength="11">
+              <div class="msg" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <details class="help" id="renavamHelp">
+            <summary>Onde encontro meu Renavam?</summary>
+            <div class="help-body">
+              <h3>No documento do veículo (CRLV)</h3>
+              <p style="margin:0">O Renavam fica no topo do CRLV, no primeiro campo, com o título <b>CÓDIGO RENAVAM</b>. São 11 números.</p>
+              <svg class="crlv" viewBox="0 0 320 120" role="img" aria-label="Esquema do CRLV com o campo Código Renavam destacado no canto superior esquerdo">
+                <rect x="1" y="1" width="318" height="118" rx="8" fill="#f7faf6" stroke="#c9d6c4"/>
+                <text x="160" y="18" text-anchor="middle" font-size="9" fill="#55705a" font-family="Arial">CERTIFICADO DE REGISTRO E LICENCIAMENTO DE VEÍCULO</text>
+                <rect x="10" y="28" width="122" height="34" rx="4" fill="#fffbe3" stroke="#f2c618" stroke-width="2"/>
+                <text x="16" y="41" font-size="8" fill="#5a6178" font-family="Arial">CÓDIGO RENAVAM</text>
+                <text x="16" y="55" font-size="12" font-weight="700" fill="#252e7d" font-family="monospace">0123456789X</text>
+                <rect x="140" y="28" width="80" height="34" rx="4" fill="#fff" stroke="#dde2ee"/>
+                <text x="146" y="41" font-size="8" fill="#9aa3b2" font-family="Arial">PLACA</text>
+                <rect x="228" y="28" width="82" height="34" rx="4" fill="#fff" stroke="#dde2ee"/>
+                <text x="234" y="41" font-size="8" fill="#9aa3b2" font-family="Arial">EXERCÍCIO</text>
+                <rect x="10" y="70" width="300" height="12" rx="3" fill="#e8ede6"/>
+                <rect x="10" y="88" width="220" height="12" rx="3" fill="#e8ede6"/>
+                <rect x="238" y="88" width="72" height="22" rx="3" fill="#e8ede6"/>
+              </svg>
+              <h3>No celular, pelo app Carteira Digital de Trânsito (CDT)</h3>
+              <ol>
+                <li>Abra o app e entre com sua conta gov.br.</li>
+                <li>Toque em <b>Veículos</b> e escolha o carro ou a moto.</li>
+                <li>Abra o <b>CRLV digital</b>: o Renavam aparece nos dados do veículo.</li>
+              </ol>
+              <p style="margin:10px 0 0">Também aparece no boleto do IPVA e no recibo de compra e venda (ATPV-e).</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="field" data-field="obs" style="margin-top:14px">
+          <label for="obs">Quer contar mais alguma coisa? <span class="opt">(opcional)</span></label>
+          <textarea id="obs" name="obs" rows="2" maxlength="300" placeholder="Ex.: comprei o carro mês passado e preciso transferir"></textarea>
+        </div>
+
+        <div class="field" data-field="lgpd">
+          <label class="consent" for="lgpd">
+            <input type="checkbox" id="lgpd" name="lgpd" required>
+            <span>Autorizo o Raul Despachante a usar estes dados para me atender pelo WhatsApp, conforme a <button type="button" class="linklike" data-privacy>política de privacidade</button> (LGPD).</span>
+          </label>
+          <div class="msg" aria-live="polite"></div>
+        </div>
+
+        <button type="submit" class="btn btn-wa"><span class="wa-ico">{{WA_ICON}}</span>Enviar pelo WhatsApp</button>
+        <p class="fineprint">Seus dados vão só para a conversa com o Raul. Nada fica salvo nesta página.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="como-funciona">
+  <div class="wrap">
+    <h2 class="display">Despachante online: como funciona</h2>
+    <p class="intro">Do primeiro “oi” ao documento pronto, sem você precisar ir ao Detran ou ao Poupatempo.</p>
+    <ol class="steps">
+      <li><h3>Preencha o formulário</h3><p>Nome, serviço, placa e Renavam. Só o essencial.</p></li>
+      <li><h3>Fale com o Raul no WhatsApp</h3><p>A mensagem chega pronta, e ele já entende o seu caso.</p></li>
+      <li><h3>Receba a análise e o orçamento</h3><p>Débitos, prazos e documentos explicados sem “despachês”.</p></li>
+      <li><h3>A gente cuida do resto</h3><p>Você acompanha pelo WhatsApp até o documento ficar pronto.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="servicos" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="display">Serviços de despachante em Itu</h2>
+    <p class="intro">Tudo o que o seu veículo e a sua habilitação precisam, com um despachante de Itu que acompanha cada etapa.</p>
+
+    <div class="svc-main">
+      <article class="svc" id="licenciamento">
+        <h3 class="display">Licenciamento 2026 e CRLV-e</h3>
+        <p>O licenciamento anual é o que deixa o veículo regular para rodar. Em São Paulo, o prazo segue o final da placa, e o CRLV-e só é liberado com os débitos em dia (IPVA, multas e taxas). O Raul confere tudo, gera as guias na ordem certa e entrega o documento digital.</p>
+        <ul>
+          <li>Consulta do licenciamento pela placa e Renavam</li>
+          <li>Pagamento de licenciamento atrasado</li>
+          <li>Emissão e impressão do CRLV-e</li>
+          <li>Licenciamento de veículos de todo o Brasil</li>
+        </ul>
+        <button class="go" type="button" data-svc="licenciamento">Quero licenciar</button>
+      </article>
+
+      <article class="svc" id="ipva">
+        <h3 class="display">IPVA 2026 SP: consulta e pagamento</h3>
+        <p>O IPVA em São Paulo pode ser pago à vista ou parcelado, nas datas do calendário da Secretaria da Fazenda para cada final de placa. Quando fica em atraso, o débito pode ir para a dívida ativa e travar o licenciamento. O Raul consulta o valor e mostra a melhor forma de regularizar.</p>
+        <ul>
+          <li>Consulta do IPVA pela placa e Renavam</li>
+          <li>IPVA atrasado e dívida ativa</li>
+          <li>Orientação sobre parcelamento</li>
+        </ul>
+        <button class="go" type="button" data-svc="ipva">Resolver meu IPVA</button>
+      </article>
+
+      <article class="svc" id="multas">
+        <h3 class="display">Consulta de multas e recursos</h3>
+        <p>Com a placa e o Renavam, o Raul consulta as multas do veículo no Detran-SP, nas prefeituras e nas rodovias, mostra o que está em aberto e o que ainda cabe recurso. Também orienta sobre pontos na CNH e indicação de condutor.</p>
+        <ul>
+          <li>Consultar multas pela placa</li>
+          <li>Pagamento para liberar o licenciamento</li>
+          <li>Defesa prévia e recurso de multa</li>
+          <li>Indicação de condutor</li>
+        </ul>
+        <button class="go" type="button" data-svc="multas">Consultar multas</button>
+      </article>
+    </div>
+
+    <div class="svc-more">
+      <article class="svc" id="transferencia">
+        <h3 class="display">Transferência de veículo</h3>
+        <p>Comprou ou vendeu? A transferência tem prazo de 30 dias depois da assinatura do ATPV-e. O Raul cuida da vistoria, das taxas e dos documentos.</p>
+        <button class="go" type="button" data-svc="transferencia">Transferir</button>
+      </article>
+      <article class="svc" id="debitos">
+        <h3 class="display">Débitos e restrições</h3>
+        <p>Vai comprar um usado? Consulta de débitos do veículo, Renavam e restrições como alienação e RENAJUD.</p>
+        <button class="go" type="button" data-svc="debitos">Consultar débitos</button>
+      </article>
+      <article class="svc" id="cnh">
+        <h3 class="display">CNH</h3>
+        <p>Renovação, 2ª via e mudança de categoria da carteira de habilitação.</p>
+        <button class="go" type="button" data-svc="cnh">Ver minha CNH</button>
+      </article>
+      <article class="svc" id="emplacamento">
+        <h3 class="display">1º emplacamento</h3>
+        <p>Registro e placas para veículo 0 km, da nota fiscal ao CRLV-e.</p>
+        <button class="go" type="button" data-svc="emplacamento">Emplacar 0 km</button>
+      </article>
+      <article class="svc" id="antt">
+        <h3 class="display">ANTT</h3>
+        <p>Registro de transportador (RNTRC) para quem trabalha com frete.</p>
+        <button class="go" type="button" data-svc="antt">Falar sobre ANTT</button>
+      </article>
+      <article class="svc" id="certificado">
+        <h3 class="display">Certificado digital</h3>
+        <p>Emissão de e-CPF e e-CNPJ para assinar e acessar serviços do governo.</p>
+        <button class="go" type="button" data-svc="certificado">Emitir certificado</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="o-que-faz" style="padding-top:0">
+  <div class="wrap">
+    <div class="explain">
+      <h2 class="display">O que faz um despachante?</h2>
+      <p>O despachante cuida da documentação de veículos e condutores junto ao Detran-SP, ao Poupatempo, à Secretaria da Fazenda e aos cartórios. Ele sabe quais guias pagar, em que ordem e com quais documentos, e evita que você perca tempo em fila ou pague taxa errada.</p>
+      <p>Com o <strong>despachante online</strong>, quase tudo se resolve pelo WhatsApp: você manda placa e Renavam, recebe o orçamento e acompanha o andamento pelo celular. Quando é preciso assinar ou entregar algum papel, o Raul combina o melhor jeito com você, aqui em Itu.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block about" id="sobre">
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <h2 class="display">Raul Despachante: o despachante de Itu</h2>
+      <p>Aqui você não fala com robô nem com central. Quem responde é o Raul, que conhece o Poupatempo, o Detran e os cartórios da região e acompanha o seu caso do começo ao fim.</p>
+      <p>Atendemos Itu e cidades vizinhas, como Salto, Cabreúva e Porto Feliz, e fazemos licenciamento de veículos de todo o Brasil.</p>
+      <div class="facts">
+        <div class="fact"><b>Itu e região</b><span>Atendimento local, de quem conhece a cidade</span></div>
+        <div class="fact"><b>Pelo WhatsApp</b><span>Você resolve sem sair de casa</span></div>
+        <div class="fact"><b>Orçamento claro</b><span>Taxas e honorários antes de começar</span></div>
+        <div class="fact"><b>Todo o Brasil</b><span>Licenciamento de veículos de outros estados</span></div>
+      </div>
+    </div>
+    <div class="raul-say">
+      <img data-copy="#raulImg" alt="" width="325" height="790">
+      <p class="bubble"><b>Pode me chamar!</b> Quem responde no WhatsApp sou eu mesmo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block faq" id="duvidas">
+  <div class="wrap">
+    <h2 class="display">Dúvidas frequentes</h2>
+    <p class="intro">Se a sua não estiver aqui, pergunte direto ao Raul no WhatsApp.</p>
+    <details><summary><h3>Quanto custa um despachante em Itu?</h3></summary><div class="ans"><p>Depende do serviço e da situação do veículo. Depois de ver a placa e o Renavam, o Raul manda um orçamento separando as taxas do governo e o valor do serviço, sem compromisso.</p></div></details>
+    <details><summary><h3>Como funciona o despachante online?</h3></summary><div class="ans"><p>Você preenche o formulário, a conversa abre no WhatsApp com os dados do veículo e o Raul responde com o que precisa ser feito, o prazo e o orçamento. O andamento é acompanhado pelo próprio WhatsApp.</p></div></details>
+    <details><summary><h3>Como pagar o licenciamento atrasado?</h3></summary><div class="ans"><p>É preciso quitar os débitos em aberto do veículo, como IPVA, multas e taxas, e então emitir o CRLV-e. O Raul levanta tudo pela placa e Renavam e gera as guias na ordem certa para liberar o documento.</p></div></details>
+    <details><summary><h3>Como parcelar o IPVA 2026 em SP?</h3></summary><div class="ans"><p>A Secretaria da Fazenda de SP permite pagar o IPVA à vista ou em parcelas, nas datas do calendário de cada final de placa. Para IPVA atrasado já inscrito em dívida ativa, as condições mudam. O Raul confere as opções para o seu veículo.</p></div></details>
+    <details><summary><h3>Como consultar multas pela placa?</h3></summary><div class="ans"><p>Mande a placa e o Renavam pelo formulário. O Raul consulta as multas do Detran-SP, das prefeituras e das rodovias e diz quais estão em aberto, quais travam o licenciamento e quais ainda cabem recurso.</p></div></details>
+    <details><summary><h3>Como descobrir o Renavam pela placa?</h3></summary><div class="ans"><p>O Renavam fica no CRLV (no primeiro campo, “Código Renavam”), no app Carteira Digital de Trânsito e no boleto do IPVA. Em geral, os sites oficiais não mostram o Renavam só com a placa.</p></div></details>
+    <details><summary><h3>Quais documentos preciso para transferir um veículo?</h3></summary><div class="ans"><p>Normalmente o ATPV-e (recibo de compra e venda) preenchido e assinado, documento com foto e CPF, comprovante de endereço e a vistoria do veículo. O prazo é de 30 dias depois da assinatura. O Raul confirma a lista para o seu caso.</p></div></details>
+    <details><summary><h3>Preciso ir até o escritório?</h3></summary><div class="ans"><p>Na maioria dos casos, não. Muita coisa se resolve online pelo WhatsApp. Quando for preciso assinar ou entregar algum documento físico, o Raul combina com você o melhor jeito.</p></div></details>
+    <details><summary><h3>Atendem fora de Itu?</h3></summary><div class="ans"><p>Sim. O foco é Itu e cidades vizinhas, como Salto, Cabreúva e Porto Feliz, e o licenciamento pode ser feito para veículos de todo o Brasil.</p></div></details>
+    <details><summary><h3>Meus dados ficam salvos no site?</h3></summary><div class="ans"><p>Não. Esta página só monta a mensagem e abre o WhatsApp. Os dados vão apenas para a conversa com o Raul e são usados para o seu atendimento.</p></div></details>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2 class="display">Precisa de um despachante em Itu?</h2>
+    <p>Mande placa e Renavam e receba o orçamento pelo WhatsApp.</p>
+    <a class="btn btn-wa" href="#atendimento"><span class="wa-ico">{{WA_ICON}}</span>Falar com o Raul</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <span class="foot-logo"><img data-copy=".brand img" alt="Raul Despachante" width="554" height="150"></span>
+      <p>Despachante em Itu/SP · Atendimento online em Itu e região</p>
+      <p>WhatsApp: <a href="#atendimento">(11) 98106-2025</a></p>
+    </div>
+    <div>
+      <h3>Serviços</h3>
+      <p><a href="#licenciamento">Licenciamento</a> · <a href="#ipva">IPVA</a> · <a href="#multas">Multas</a></p>
+      <p><a href="#transferencia">Transferência</a> · <a href="#cnh">CNH</a></p>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <p><a href="https://rauldespachante.com.br/">Site principal</a></p>
+      <p><a href="https://www.instagram.com/rauldespachante" rel="noopener" target="_blank">Instagram</a></p>
+      <p><button type="button" class="linklike" data-privacy>Política de privacidade</button></p>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/5511981062025" target="_blank" rel="noopener" aria-label="Falar com o Raul no WhatsApp">{{WA_ICON}}<span class="fab-label">Fale com o Raul</span></a>
+
+<dialog id="privacy" aria-labelledby="privacyTitle">
+  <div class="dlg">
+    <h2 id="privacyTitle">Como usamos seus dados</h2>
+    <p>Esta página coleta apenas o necessário para o primeiro atendimento:</p>
+    <ul>
+      <li><b>O quê:</b> nome, serviço desejado, placa, Renavam e a observação que você escrever.</li>
+      <li><b>Para quê:</b> identificar o veículo, consultar a situação dele e responder ao seu pedido.</li>
+      <li><b>Onde fica:</b> os dados não são gravados nesta página. Eles seguem na mensagem que você mesmo envia pelo WhatsApp ao Raul Despachante.</li>
+      <li><b>Seus direitos:</b> a qualquer momento você pode pedir pelo WhatsApp para ver, corrigir ou apagar seus dados.</li>
+    </ul>
+    <p style="font-size:13px;color:var(--muted)">Base legal: consentimento e procedimentos preliminares a pedido do titular (LGPD, art. 7º, I e V).</p>
+    <form method="dialog"><button class="btn">Entendi</button></form>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  "use strict";
+
+  var CONFIG = {
+    whatsapp: "5511981062025",
+    // Fase 2: URL do webhook (n8n/Make). Vazio = só abre o WhatsApp.
+    webhookUrl: ""
+  };
+
+  var SERVICOS = {
+    licenciamento: { label: "Licenciamento (CRLV)",           veiculo: true },
+    ipva:          { label: "IPVA",                           veiculo: true },
+    multas:        { label: "Consulta de multas",             veiculo: true },
+    transferencia: { label: "Transferência de veículo",       veiculo: true },
+    debitos:       { label: "Consulta de débitos do veículo", veiculo: true },
+    emplacamento:  { label: "1º emplacamento (0 km)",         veiculo: false,
+                     nota: "Veículo 0 km ainda não tem placa nem Renavam. O Raul vai pedir a nota fiscal pelo WhatsApp." },
+    cnh:           { label: "CNH",                            veiculo: false,
+                     nota: "Para CNH não precisa de placa nem Renavam. É só enviar e contar o que precisa." },
+    antt:          { label: "ANTT (RNTRC)",                   veiculo: false,
+                     nota: "Para ANTT, o Raul pede pelo WhatsApp os dados do transportador e dos veículos." },
+    certificado:   { label: "Certificado digital",            veiculo: false,
+                     nota: "Certificado digital não precisa de placa nem Renavam. Conte se é e-CPF ou e-CNPJ." }
+  };
+
+  function onlyDigits(s) { return String(s || "").replace(/\D/g, ""); }
+
+  // Renavam: 11 dígitos (os antigos de 9 recebem zeros à esquerda).
+  // DV = módulo 11 sobre os 10 primeiros dígitos, pesos 3,2,9,8,7,6,5,4,3,2.
+  function renavamValido(valor) {
+    var r = onlyDigits(valor);
+    if (r.length === 9) r = "00" + r;
+    if (r.length !== 11 || /^(\d)\1{10}$/.test(r)) return false;
+    var pesos = [3, 2, 9, 8, 7, 6, 5, 4, 3, 2], soma = 0;
+    for (var i = 0; i < 10; i++) soma += Number(r[i]) * pesos[i];
+    var dv = (soma * 10) % 11;
+    if (dv === 10) dv = 0;
+    return dv === Number(r[10]);
+  }
+
+  function normalizaPlaca(v) { return String(v || "").toUpperCase().replace(/[^A-Z0-9]/g, ""); }
+  function placaTipo(v) {
+    var p = normalizaPlaca(v);
+    if (/^[A-Z]{3}[0-9]{4}$/.test(p)) return "antiga";
+    if (/^[A-Z]{3}[0-9][A-Z][0-9]{2}$/.test(p)) return "mercosul";
+    return null;
+  }
+  function formataPlaca(v) {
+    var p = normalizaPlaca(v);
+    return placaTipo(p) === "antiga" ? p.slice(0, 3) + "-" + p.slice(3) : p;
+  }
+
+  window.RaulForm = { renavamValido: renavamValido, placaTipo: placaTipo };
+
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $("lead"), nome = $("nome"), servico = $("servico"), placa = $("placa"), renavam = $("renavam"),
+      obs = $("obs"), lgpd = $("lgpd"), vehicle = $("vehicle"), note = $("noteNoVehicle"), formError = $("formError");
+
+  // Imagens repetidas reaproveitam a que já está embutida
+  Array.prototype.forEach.call(document.querySelectorAll("img[data-copy]"), function (img) {
+    img.src = document.querySelector(img.getAttribute("data-copy")).src;
+  });
+
+  function setState(name, ok, text) {
+    var f = form.querySelector('[data-field="' + name + '"]');
+    f.classList.toggle("invalid", ok === false);
+    f.classList.toggle("valid", ok === true);
+    f.querySelector(".msg").textContent = text || "";
+    var input = f.querySelector("input,select");
+    if (input) input.setAttribute("aria-invalid", ok === false ? "true" : "false");
+  }
+
+  function precisaVeiculo() { var s = SERVICOS[servico.value]; return !s || s.veiculo; }
+
+  function atualizaServico() {
+    var s = SERVICOS[servico.value], mostra = precisaVeiculo();
+    vehicle.hidden = !mostra;
+    placa.required = renavam.required = mostra;
+    note.hidden = mostra || !s;
+    note.textContent = s && s.nota ? s.nota : "";
+    if (s) setState("servico", null);
+  }
+
+  var checks = {
+    nome: function () { return nome.value.trim().length < 2 ? [false, "Informe seu nome."] : [null, ""]; },
+    servico: function () { return servico.value ? [null, ""] : [false, "Escolha um serviço."]; },
+    placa: function () {
+      if (!precisaVeiculo()) return [null, ""];
+      if (!normalizaPlaca(placa.value)) return [false, "Informe a placa."];
+      var t = placaTipo(placa.value);
+      if (!t) return [false, "Placa inválida. Use ABC-1234 ou ABC1D23."];
+      return [true, t === "mercosul" ? "Placa Mercosul ✓" : "Placa no padrão antigo ✓"];
+    },
+    renavam: function () {
+      if (!precisaVeiculo()) return [null, ""];
+      var d = onlyDigits(renavam.value);
+      if (!d) return [false, "Informe o Renavam."];
+      if (d.length !== 11 && d.length !== 9) return [false, "O Renavam tem 11 números (faltam " + Math.max(0, 11 - d.length) + ")."];
+      if (!renavamValido(d)) return [false, "Esse Renavam não confere. Confira os números no CRLV."];
+      return [true, "Renavam válido ✓"];
+    },
+    lgpd: function () { return lgpd.checked ? [null, ""] : [false, "Marque a autorização para continuar."]; }
+  };
+  function run(name) { var r = checks[name](); setState(name, r[0], r[1]); return r[0] !== false; }
+
+  placa.addEventListener("input", function () {
+    var p = normalizaPlaca(placa.value).slice(0, 7);
+    placa.value = p.length > 3 && /^[0-9]{4}$/.test(p.slice(3)) ? p.slice(0, 3) + "-" + p.slice(3) : p;
+    if (p.length === 7) run("placa"); else setState("placa", null);
+  });
+  renavam.addEventListener("input", function () {
+    var d = onlyDigits(renavam.value).slice(0, 11);
+    renavam.value = d;
+    if (d.length === 11) run("renavam"); else setState("renavam", null);
+  });
+  nome.addEventListener("blur", function () { if (nome.value) run("nome"); });
+  placa.addEventListener("blur", function () { if (placa.value) run("placa"); });
+  renavam.addEventListener("blur", function () { if (renavam.value) run("renavam"); });
+  servico.addEventListener("change", atualizaServico);
+  lgpd.addEventListener("change", function () { run("lgpd"); });
+
+  Array.prototype.forEach.call(document.querySelectorAll("[data-svc]"), function (b) {
+    b.addEventListener("click", function () {
+      servico.value = b.getAttribute("data-svc");
+      atualizaServico();
+      form.scrollIntoView({ behavior: "smooth", block: "start" });
+      setTimeout(function () { nome.focus({ preventScroll: true }); }, 400);
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: "servico_card", servico: servico.value });
+    });
+  });
+
+  function origem() {
+    var q = new URLSearchParams(location.search);
+    var parts = ["utm_source", "utm_medium", "utm_campaign"].map(function (k) { return q.get(k); }).filter(Boolean);
+    return parts.length ? parts.join(" / ") : "site";
+  }
+
+  function montaMensagem(d) {
+    var linhas = ["Olá, Raul! Vim pelo site e quero atendimento.", "", "*Nome:* " + d.nome, "*Serviço:* " + d.servico];
+    if (d.placa) linhas.push("*Placa:* " + d.placa);
+    if (d.renavam) linhas.push("*Renavam:* " + d.renavam);
+    if (d.obs) linhas.push("*Detalhes:* " + d.obs);
+    linhas.push("", "_Autorizo o uso destes dados para o meu atendimento (LGPD)._");
+    return linhas.join("\n");
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var primeiroErro = null;
+    ["nome", "servico", "placa", "renavam", "lgpd"].forEach(function (n) { if (!run(n) && !primeiroErro) primeiroErro = n; });
+    if (primeiroErro) {
+      formError.textContent = "Confira os campos destacados.";
+      formError.classList.add("show");
+      var el = form.querySelector('[data-field="' + primeiroErro + '"] input, [data-field="' + primeiroErro + '"] select');
+      if (el) el.focus();
+      return;
+    }
+    formError.classList.remove("show");
+
+    var veic = precisaVeiculo();
+    var dados = {
+      nome: nome.value.trim().replace(/\s+/g, " "),
+      servico: SERVICOS[servico.value].label,
+      servico_id: servico.value,
+      placa: veic ? formataPlaca(placa.value) : "",
+      placa_tipo: veic ? placaTipo(placa.value) : "",
+      renavam: veic ? onlyDigits(renavam.value).padStart(11, "0") : "",
+      obs: obs.value.trim().replace(/\s+/g, " "),
+      origem: origem(),
+      consentimento_lgpd: true,
+      enviado_em: new Date().toISOString()
+    };
+
+    var url = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(montaMensagem(dados));
+
+    if (CONFIG.webhookUrl && navigator.sendBeacon) {
+      try { navigator.sendBeacon(CONFIG.webhookUrl, new Blob([JSON.stringify(dados)], { type: "text/plain" })); } catch (err) {}
+    }
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: "lead_whatsapp", servico: dados.servico_id, placa_tipo: dados.placa_tipo, origem: dados.origem });
+
+    var w = window.open(url, "_blank", "noopener");
+    if (!w) location.href = url;
+  });
+
+  var fab = $("fab");
+  fab.href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent("Olá, Raul! Vim pelo site e quero atendimento.");
+  fab.addEventListener("click", function () {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: "whatsapp_flutuante" });
+  });
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (en) { fab.classList.toggle("away", en[0].isIntersecting); }, { threshold: 0 }).observe(form);
+  }
+
+  function abrePrivacidade() { var d = $("privacy"); if (d.showModal) d.showModal(); else d.setAttribute("open", ""); }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-privacy]"), function (b) { b.addEventListener("click", abrePrivacidade); });
+
+  // ?servico=ipva pré-seleciona o serviço (links de anúncios e do WordPress)
+  var pre = new URLSearchParams(location.search).get("servico");
+  if (pre && SERVICOS[pre]) servico.value = pre;
+  atualizaServico();
+})();
+</script>
+</body>
+</html>
