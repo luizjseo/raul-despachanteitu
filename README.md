@@ -53,6 +53,10 @@ Base: export do Semrush com as posições orgânicas do despachantedok.com.br (d
 | Card Transferência, FAQ | transferência de veículo · documentos para transferência | 14.800 · 2.400 |
 | Card Débitos, FAQ | debitos veiculos · consulta renavam · como descobrir o renavam pela placa | 9.900 · 27.100 · 3.600 |
 
+Área de atendimento: Itu, Sorocaba e região (Salto, Cabreúva, Porto Feliz), citada no hero, na seção sobre, no FAQ, na chamada final, no rodapé e no schema.
+
+Ordem da página (a história): topo e formulário → serviços → como funciona → o que faz um despachante → sobre o Raul → dúvidas → chamada final. Tom: humano e profissional, sem gíria.
+
 Termos estaduais de RJ, MG e PR e as buscas por modelo de carro ou tabela FIPE ficaram de fora: não são público do Raul.
 
 Schema: `LocalBusiness` (com áreas atendidas e catálogo de serviços) e `FAQPage`.
