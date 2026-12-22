@@ -99,13 +99,17 @@ img{max-width:100%;height:auto}
 
 /* Raul + balão */
 .raul-say{display:flex;align-items:flex-end;gap:10px;position:relative}
-.raul-say img{flex:none;display:block;filter:drop-shadow(0 10px 16px rgba(0,0,0,.35))}
-.bubble{position:relative;align-self:flex-start;background:#fff;color:var(--ink);border-radius:16px;padding:10px 14px;font-size:14px;line-height:1.4;box-shadow:var(--shadow);margin:0}
+.raul-fig{position:relative;flex:none}
+.raul-fig img{position:relative;z-index:1;display:block;width:100%;filter:drop-shadow(0 10px 16px rgba(0,0,0,.35))}
+.raul-fig .star{position:absolute;z-index:0;left:50%;top:-2%;width:150%;height:auto;transform:translateX(-50%) rotate(-12deg);opacity:.9;filter:drop-shadow(0 0 24px rgba(249,221,84,.35));pointer-events:none}
+.bubble{z-index:2;text-align:left;position:relative;align-self:flex-start;background:#fff;color:var(--ink);border-radius:16px;padding:10px 14px;font-size:14px;line-height:1.4;box-shadow:var(--shadow);margin:0}
 .bubble b{color:var(--navy);font-style:italic}
 .bubble::before{content:"";position:absolute;left:-9px;top:18px;border:10px solid transparent;border-left:0;border-right-color:#fff}
-.hero .raul-say{margin:8px 0 -96px;padding-left:4px}
-.hero .raul-say img{width:104px}
-.hero .bubble{margin-top:34px;max-width:230px}
+.hero-copy{text-align:center}
+.hero .lead{margin:0 auto 6px}
+.hero .raul-say{justify-content:center;margin:26px 0 -120px;padding-left:22px}
+.hero .raul-fig{width:138px}
+.hero .bubble{margin-top:52px;max-width:190px}
 
 /* Formulário */
 .card{position:relative;z-index:3;background:var(--card);color:var(--ink);border-radius:var(--r);box-shadow:var(--shadow);padding:20px;border-top:6px solid var(--amber);margin-bottom:34px}
@@ -153,19 +157,33 @@ details.help[open] summary{border-bottom:1px solid var(--line)}
 .form-error.show{display:block}
 
 /* Seções */
-section.block{padding:44px 0}
+section.block{padding:36px 0}
+.head{text-align:center}
+.head .intro{margin-left:auto;margin-right:auto}
 section.block h2{font-size:clamp(25px,6vw,36px);line-height:1.12;margin:0 0 10px;color:var(--navy)}
 .intro{color:var(--muted);margin:0 0 24px;max-width:46em}
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
-.steps li{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 16px 64px;position:relative;counter-increment:s}
-.steps li::before{content:counter(s);position:absolute;left:16px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--amber);font-weight:900;font-style:italic;display:grid;place-items:center;box-shadow:0 0 0 3px var(--amber)}
-.steps h3{font-size:16px;margin:0 0 2px}
-.steps p{margin:0;color:var(--muted);font-size:15px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;counter-reset:s}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;position:relative;counter-increment:s}
+.steps li::before{content:counter(s);position:static;margin:0 0 10px 3px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--amber);font-weight:900;font-style:italic;display:grid;place-items:center;box-shadow:0 0 0 3px var(--amber)}
+.steps h3{font-size:15px;line-height:1.3;margin:0 0 4px}
+.steps p{margin:0;color:var(--muted);font-size:14px;line-height:1.45}
 
-.svc-main{display:grid;gap:14px;margin-bottom:14px}
+.svc-main{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:4px 18px 12px;scroll-padding-inline:18px;scrollbar-width:none}
+.svc-main::-webkit-scrollbar{display:none}
+.svc-main .svc{flex:0 0 84%;scroll-snap-align:start}
+.swipe{font-size:13px;color:var(--muted);text-align:center;margin:2px 0 18px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 16px}
+.tags li{background:var(--amber-soft);border:1px solid #f3e29a;color:var(--navy);font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{position:relative;background:#fff;border:1px solid var(--line);border-left:5px solid var(--amber);border-radius:12px;padding:12px}
+.tile h3{margin:0 0 2px;font-size:15px;line-height:1.25;color:var(--navy);font-style:italic;font-weight:900}
+.tile p{margin:0;font-size:13px;line-height:1.35;color:var(--muted)}
+.go-link{background:none;border:0;padding:0;margin-top:8px;font:inherit;font-size:13px;font-weight:800;color:var(--navy);cursor:pointer}
+.go-link::after{content:"";position:absolute;inset:0;border-radius:12px}
+.tile:hover{border-color:var(--navy)}
 .svc{background:#fff;border:1px solid var(--line);border-left:6px solid var(--amber);border-radius:var(--r);padding:18px;display:flex;flex-direction:column}
 .svc h3{margin:0 0 6px;color:var(--navy);font-size:20px;line-height:1.2}
-.svc p{margin:0 0 10px;color:#3d4460;font-size:15px}
+.svc p{margin:0 0 12px;color:#3d4460;font-size:15px;line-height:1.5}
 .svc ul{margin:0 0 14px;padding-left:20px;font-size:15px;color:#3d4460}
 .svc li{margin-bottom:3px}
 .svc .go{margin-top:auto;align-self:flex-start;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:9px 16px;font:inherit;font-size:14px;font-weight:800;font-style:italic;cursor:pointer}
@@ -184,12 +202,16 @@ section.block h2{font-size:clamp(25px,6vw,36px);line-height:1.12;margin:0 0 10px
 .about h2{color:#fff!important}
 .about p{opacity:.94;margin:0 0 12px}
 .about-grid{display:grid;gap:22px}
+.about-text{text-align:center}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;list-style:none;padding:0;margin:16px 0 0}
+.chips li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.chips li::before{content:"✓";color:var(--amber);margin-right:6px}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
 .fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px}
 .fact b{display:block;color:var(--amber);font-style:italic}
 .fact span{font-size:13px;opacity:.9}
 .about .raul-say{justify-content:center}
-.about .raul-say img{width:128px;margin-bottom:-2px}
+.about .raul-fig{width:118px;margin-bottom:-2px}
 .about .bubble{margin-top:28px;max-width:250px;font-size:15px}
 
 .faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
@@ -208,7 +230,7 @@ section.block h2{font-size:clamp(25px,6vw,36px);line-height:1.12;margin:0 0 10px
 
 footer{background:var(--navy-2);color:#cfd8e6;font-size:14px;padding:28px 0 96px}
 footer a{color:#fff}
-footer .cols{display:grid;gap:18px}
+footer .cols{display:grid;gap:18px;text-align:center}
 footer h3{color:#fff;font-size:15px;margin:0 0 6px}
 footer p{margin:0 0 4px}
 .foot-logo{display:inline-block;background:#fff;border-radius:12px;padding:8px 12px;margin-bottom:10px}
@@ -235,29 +257,37 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
 @media (min-width:700px){
   .row2{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
-  .svc-main{grid-template-columns:repeat(3,1fr)}
-  .svc-more{grid-template-columns:repeat(3,1fr)}
-  .hero .raul-say img{width:130px}
-  .hero .raul-say{margin-bottom:-110px}
-  .about .raul-say img{width:170px}
+  .svc-main{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin:0 0 14px;padding:0}
+  .swipe{display:none}
+  .tiles{grid-template-columns:repeat(3,1fr)}
+  .hero .raul-fig{width:160px}
+  .hero .raul-say{margin-bottom:-130px}
+  .hero .bubble{max-width:240px}
+  .about .raul-fig{width:160px}
 }
 @media (min-width:960px){
   .hero{padding:40px 0 0}
   .hero::after{height:140px}
   .hero-grid{grid-template-columns:1.12fr 1fr;gap:40px;align-items:stretch}
-  .hero-copy{display:flex;flex-direction:column;padding-top:18px}
+  .hero-copy{display:flex;flex-direction:column;padding-top:18px;text-align:left}
+  .hero .lead{margin:0 0 6px}
+  section.block{padding:48px 0}
+  .head{text-align:left}
+  .head .intro{margin-left:0}
   .lead{font-size:18px}
   .trust{display:block}
-  .hero .raul-say{margin:auto 0 0;padding:20px 0 0}
-  .hero .raul-say img{width:190px}
+  .hero .raul-say{justify-content:flex-start;margin:auto 0 0;padding:56px 0 0 30px}
+  .hero .raul-fig{width:190px}
   .hero .bubble{margin-top:46px;max-width:260px;font-size:15px}
   .card{margin-bottom:64px}
   .steps{grid-template-columns:repeat(4,1fr)}
   .about-grid{grid-template-columns:1.25fr 1fr;align-items:end}
   .about-text{padding-bottom:44px}
   .about .raul-say{justify-content:flex-start}
-  .about .raul-say img{width:220px}
-  footer .cols{grid-template-columns:2fr 1fr 1fr}
+  .about .raul-fig{width:210px}
+  .about-text{text-align:left}
+  .chips{justify-content:flex-start}
+  footer .cols{grid-template-columns:2fr 1fr 1fr;text-align:left}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -277,14 +307,14 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
     <div class="hero-copy">
       <span class="pill">Raul Despachante · Cidade Nova, Itu/SP</span>
       <h1 class="display">Despachante em Itu <em>que cuida de tudo para você</em></h1>
-      <p class="lead">Licenciamento a vencer, IPVA em atraso ou multas pendentes? Envie a placa do veículo e o Raul verifica a situação e explica, com clareza, o que precisa ser feito.</p>
+      <p class="lead">Licenciamento, IPVA e multas resolvidos por quem conhece cada etapa. Envie a placa do veículo e o Raul explica o que precisa ser feito.</p>
       <ul class="trust">
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f9dd54" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Atendimento feito pelo próprio Raul</li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f9dd54" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Escritório em Itu e atendimento em Sorocaba e região</li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f9dd54" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Orçamento informado antes de iniciar o serviço</li>
       </ul>
       <div class="raul-say">
-        <img id="raulImg" src="{{RAUL}}" alt="Raul, o despachante de Itu, fazendo sinal de positivo" width="325" height="790" fetchpriority="high">
+        <div class="raul-fig"><svg class="star" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,3 61.8,37.6 98,38.2 69,60.2 79.4,95 50,74.5 20.6,95 31,60.2 2,38.2 38.2,37.6" fill="#f9dd54" stroke="#f2c618" stroke-width="1.5" stroke-linejoin="round"/></svg><img id="raulImg" src="{{RAUL}}" alt="Raul, o despachante de Itu, fazendo sinal de positivo" width="325" height="790" fetchpriority="high"></div>
         <p class="bubble"><b>Olá, eu sou o Raul.</b> Conte o que o seu veículo precisa e eu oriento você em cada etapa.</p>
       </div>
     </div>
@@ -392,90 +422,55 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
 
 <section class="block" id="servicos">
   <div class="wrap">
-    <h2 class="display">Serviços de despachante em Itu</h2>
-    <p class="intro">Do licenciamento anual à transferência de propriedade, o Raul cuida da documentação do seu veículo e da sua habilitação junto ao Detran-SP e aos demais órgãos, para que você não precise enfrentar filas nem decifrar formulários.</p>
+    <div class="head">
+      <h2 class="display">Serviços de despachante em Itu</h2>
+      <p class="intro">O Raul cuida da documentação do seu veículo e da sua habilitação junto ao Detran-SP, sem filas e sem formulários complicados.</p>
+    </div>
 
-    <div class="svc-main">
+    <div class="svc-main" aria-label="Principais serviços">
       <article class="svc" id="licenciamento">
         <h3 class="display">Licenciamento 2026 e CRLV-e</h3>
-        <p>O licenciamento anual mantém o veículo regularizado para circular. Em São Paulo, o prazo varia conforme o final da placa, e o CRLV-e só é emitido quando não há débitos em aberto, como IPVA, multas e taxas. O Raul verifica cada pendência, gera as guias na ordem correta e entrega o documento digital.</p>
-        <ul>
-          <li>Consulta do licenciamento pela placa e pelo Renavam</li>
-          <li>Regularização de licenciamento atrasado</li>
-          <li>Emissão e impressão do CRLV-e</li>
-          <li>Licenciamento de veículos de outros estados</li>
-        </ul>
+        <p>O CRLV-e só é liberado com IPVA, multas e taxas em dia. O Raul verifica as pendências, emite as guias na ordem correta e entrega o documento digital.</p>
+        <ul class="tags"><li>Licenciamento atrasado</li><li>Emissão do CRLV-e</li><li>Veículos de outros estados</li></ul>
         <button class="go" type="button" data-svc="licenciamento">Solicitar licenciamento</button>
       </article>
-
       <article class="svc" id="ipva">
-        <h3 class="display">IPVA 2026 SP: consulta e pagamento</h3>
-        <p>O IPVA paulista pode ser pago à vista ou parcelado, de acordo com o calendário da Secretaria da Fazenda para cada final de placa. Quando o imposto fica em atraso, o débito pode ser inscrito em dívida ativa e impedir o licenciamento. O Raul consulta o valor atualizado e apresenta a forma mais adequada de regularizar.</p>
-        <ul>
-          <li>Consulta do IPVA pela placa e pelo Renavam</li>
-          <li>Regularização de IPVA atrasado e dívida ativa</li>
-          <li>Orientação sobre parcelamento</li>
-        </ul>
+        <h3 class="display">IPVA 2026 SP</h3>
+        <p>Consulta do valor pela placa, pagamento à vista ou parcelado e regularização de IPVA atrasado ou inscrito em dívida ativa.</p>
+        <ul class="tags"><li>Consulta pela placa</li><li>IPVA atrasado</li><li>Parcelamento</li></ul>
         <button class="go" type="button" data-svc="ipva">Regularizar IPVA</button>
       </article>
-
       <article class="svc" id="multas">
         <h3 class="display">Consulta de multas e recursos</h3>
-        <p>Com a placa e o Renavam, o Raul consulta as multas registradas no Detran-SP, nas prefeituras e nas rodovias, informa quais estão em aberto e avalia quais ainda admitem recurso. Também orienta sobre a pontuação na CNH e a indicação de condutor.</p>
-        <ul>
-          <li>Consulta de multas pela placa</li>
-          <li>Pagamento para liberar o licenciamento</li>
-          <li>Defesa prévia e recurso de multa</li>
-          <li>Indicação de condutor</li>
-        </ul>
+        <p>Consulta de multas no Detran-SP, nas prefeituras e nas rodovias, com orientação sobre recursos e pontuação na CNH.</p>
+        <ul class="tags"><li>Consulta pela placa</li><li>Recurso de multa</li><li>Indicação de condutor</li></ul>
         <button class="go" type="button" data-svc="multas">Consultar multas</button>
       </article>
     </div>
+    <p class="swipe" aria-hidden="true">Deslize para ver os outros serviços →</p>
 
-    <div class="svc-more">
-      <article class="svc" id="transferencia">
-        <h3 class="display">Transferência de veículo</h3>
-        <p>Na compra ou venda de um veículo, a transferência deve ser feita em até 30 dias após a assinatura do ATPV-e. O Raul organiza a vistoria, as taxas e a documentação.</p>
-        <button class="go" type="button" data-svc="transferencia">Solicitar transferência</button>
-      </article>
-      <article class="svc" id="debitos">
-        <h3 class="display">Débitos e restrições</h3>
-        <p>Antes de comprar um veículo usado, verifique débitos, Renavam e restrições como alienação fiduciária e RENAJUD.</p>
-        <button class="go" type="button" data-svc="debitos">Consultar débitos</button>
-      </article>
-      <article class="svc" id="cnh">
-        <h3 class="display">CNH</h3>
-        <p>Renovação, segunda via e mudança de categoria da Carteira Nacional de Habilitação.</p>
-        <button class="go" type="button" data-svc="cnh">Atendimento de CNH</button>
-      </article>
-      <article class="svc" id="emplacamento">
-        <h3 class="display">1º emplacamento</h3>
-        <p>Registro e emplacamento de veículos 0 km, da nota fiscal à emissão do CRLV-e.</p>
-        <button class="go" type="button" data-svc="emplacamento">Emplacar veículo 0 km</button>
-      </article>
-      <article class="svc" id="antt">
-        <h3 class="display">ANTT</h3>
-        <p>Inscrição e regularização no RNTRC para transportadores de carga.</p>
-        <button class="go" type="button" data-svc="antt">Atendimento ANTT</button>
-      </article>
-      <article class="svc" id="certificado">
-        <h3 class="display">Certificado digital</h3>
-        <p>Emissão de e-CPF e e-CNPJ para assinar documentos e acessar serviços do governo.</p>
-        <button class="go" type="button" data-svc="certificado">Solicitar certificado</button>
-      </article>
+    <div class="tiles">
+      <article class="tile" id="transferencia"><h3>Transferência de veículo</h3><p>Compra e venda, em até 30 dias</p><button class="go-link" type="button" data-svc="transferencia">Solicitar →</button></article>
+      <article class="tile" id="debitos"><h3>Débitos e restrições</h3><p>Antes de comprar um usado</p><button class="go-link" type="button" data-svc="debitos">Consultar →</button></article>
+      <article class="tile" id="cnh"><h3>CNH</h3><p>Renovação e segunda via</p><button class="go-link" type="button" data-svc="cnh">Solicitar →</button></article>
+      <article class="tile" id="emplacamento"><h3>1º emplacamento</h3><p>Veículos 0 km</p><button class="go-link" type="button" data-svc="emplacamento">Solicitar →</button></article>
+      <article class="tile" id="antt"><h3>ANTT</h3><p>Registro de transportador (RNTRC)</p><button class="go-link" type="button" data-svc="antt">Solicitar →</button></article>
+      <article class="tile" id="certificado"><h3>Certificado digital</h3><p>e-CPF e e-CNPJ</p><button class="go-link" type="button" data-svc="certificado">Solicitar →</button></article>
     </div>
   </div>
 </section>
 
 <section class="block" id="como-funciona" style="padding-top:0">
   <div class="wrap">
-    <h2 class="display">Como funciona o despachante online</h2>
-    <p class="intro">Todo o atendimento pode ser feito pelo WhatsApp, sem necessidade de ir ao Detran ou ao Poupatempo.</p>
+    <div class="head">
+      <h2 class="display">Como funciona o despachante online</h2>
+      <p class="intro">Tudo pelo WhatsApp, sem ir ao Detran ou ao Poupatempo.</p>
+    </div>
     <ol class="steps">
-      <li><h3>Envie seus dados</h3><p>Informe nome, serviço, placa e Renavam no formulário do início da página.</p></li>
-      <li><h3>Converse com o Raul</h3><p>A mensagem chega pronta no WhatsApp, e o atendimento começa com as informações do seu caso.</p></li>
-      <li><h3>Receba a análise e o orçamento</h3><p>O Raul apresenta as pendências, os prazos, os documentos necessários e o valor do serviço.</p></li>
-      <li><h3>Acompanhe até a conclusão</h3><p>Cada atualização chega pelo WhatsApp até o documento ficar pronto.</p></li>
+      <li><h3>Envie seus dados</h3><p>Nome, serviço, placa e Renavam.</p></li>
+      <li><h3>Converse com o Raul</h3><p>A mensagem chega pronta no WhatsApp.</p></li>
+      <li><h3>Receba o orçamento</h3><p>Pendências, prazos e valores antes de começar.</p></li>
+      <li><h3>Acompanhe tudo</h3><p>Atualizações até o documento ficar pronto.</p></li>
     </ol>
   </div>
 </section>
@@ -484,8 +479,8 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
   <div class="wrap">
     <div class="explain">
       <h2 class="display">O que faz um despachante?</h2>
-      <p>O despachante é o profissional que cuida da documentação de veículos e condutores junto ao Detran-SP, ao Poupatempo, à Secretaria da Fazenda e aos cartórios. Ele sabe quais guias devem ser pagas, em que ordem e com quais documentos, o que evita idas desnecessárias, filas e cobranças indevidas.</p>
-      <p>No <strong>despachante online</strong>, a maior parte do processo é resolvida à distância: você envia a placa e o Renavam, recebe o orçamento e acompanha o andamento pelo celular. Quando é necessário assinar ou entregar um documento físico, o atendimento acontece no escritório, em Itu.</p>
+      <p>O despachante cuida da documentação de veículos e condutores junto ao Detran-SP, ao Poupatempo, à Secretaria da Fazenda e aos cartórios, evitando filas, idas desnecessárias e taxas pagas por engano.</p>
+      <p>No <strong>despachante online</strong>, quase tudo é resolvido pelo celular. Quando é preciso assinar algum documento, o atendimento é feito no escritório, em Itu.</p>
     </div>
   </div>
 </section>
@@ -494,17 +489,12 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
   <div class="wrap about-grid">
     <div class="about-text">
       <h2 class="display">Raul Despachante: atendimento em Itu, Sorocaba e região</h2>
-      <p>No Raul Despachante, cada cliente é atendido pelo próprio Raul, que conhece de perto os procedimentos do Detran, do Poupatempo e dos cartórios da região e acompanha cada processo do início ao fim.</p>
-      <p>O escritório fica na Av. da Paz Universal, 2031, no bairro Cidade Nova, em Itu. O atendimento abrange Itu, Sorocaba e região, incluindo Salto, Cabreúva e Porto Feliz, e o licenciamento pode ser feito para veículos de todo o Brasil.</p>
-      <div class="facts">
-        <div class="fact"><b>Itu, Sorocaba e região</b><span>Atendimento no escritório e online</span></div>
-        <div class="fact"><b>Pelo WhatsApp</b><span>Todo o processo acompanhado pelo celular</span></div>
-        <div class="fact"><b>Orçamento transparente</b><span>Taxas e honorários informados antes de começar</span></div>
-        <div class="fact"><b>Todo o Brasil</b><span>Licenciamento de veículos de outros estados</span></div>
-      </div>
+      <p>Cada cliente é atendido pelo próprio Raul, que acompanha o processo do início ao fim.</p>
+      <p>O escritório fica na Av. da Paz Universal, 2031, Cidade Nova, em Itu. Atendemos Itu, Sorocaba e região, incluindo Salto, Cabreúva e Porto Feliz, e fazemos licenciamento de veículos de todo o Brasil.</p>
+      <ul class="chips"><li>Itu, Sorocaba e região</li><li>Atendimento pelo WhatsApp</li><li>Orçamento transparente</li><li>Veículos de todo o Brasil</li></ul>
     </div>
     <div class="raul-say">
-      <img data-copy="#raulImg" alt="" width="325" height="790">
+      <div class="raul-fig"><img data-copy="#raulImg" alt="" width="325" height="790"></div>
       <p class="bubble"><b>Será um prazer atender você.</b> No WhatsApp, quem responde sou eu.</p>
     </div>
   </div>
@@ -512,8 +502,10 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
 
 <section class="block faq" id="duvidas">
   <div class="wrap">
-    <h2 class="display">Dúvidas frequentes</h2>
-    <p class="intro">Caso a sua dúvida não esteja aqui, envie uma mensagem ao Raul pelo WhatsApp.</p>
+    <div class="head">
+      <h2 class="display">Dúvidas frequentes</h2>
+      <p class="intro">Caso a sua dúvida não esteja aqui, envie uma mensagem ao Raul pelo WhatsApp.</p>
+    </div>
     <details><summary><h3>Quanto custa um despachante em Itu?</h3></summary><div class="ans"><p>O valor depende do serviço e da situação do veículo. Após receber a placa e o Renavam, o Raul envia um orçamento que separa as taxas do governo do valor do serviço, sem compromisso.</p></div></details>
     <details><summary><h3>Como funciona o despachante online?</h3></summary><div class="ans"><p>Você preenche o formulário, a conversa é aberta no WhatsApp com os dados do veículo e o Raul responde com o que precisa ser feito, o prazo e o orçamento. O andamento é acompanhado pelo próprio WhatsApp.</p></div></details>
     <details><summary><h3>Como pagar o licenciamento atrasado?</h3></summary><div class="ans"><p>É necessário quitar os débitos em aberto do veículo, como IPVA, multas e taxas, para então emitir o CRLV-e. O Raul levanta todas as pendências pela placa e pelo Renavam e gera as guias na ordem correta.</p></div></details>
