@@ -172,6 +172,10 @@ section.block h2{font-size:clamp(25px,6vw,36px);line-height:1.12;margin:0 0 10px
 .svc-main::-webkit-scrollbar{display:none}
 .svc-main .svc{flex:0 0 84%;scroll-snap-align:start}
 .swipe{font-size:13px;color:var(--muted);text-align:center;margin:2px 0 18px}
+.checks{list-style:none;padding:0;margin:0 0 18px;font-size:15px;color:#3d4460}
+.checks li{position:relative;padding-left:24px;margin-bottom:6px}
+.checks li::before{content:"";position:absolute;left:2px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--amber) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2l2.6 2.6L12 5.4' fill='none' stroke='%23252e7d' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.svc-main .svc p{min-height:4.5em}
 .tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 16px}
 .tags li{background:var(--amber-soft);border:1px solid #f3e29a;color:var(--navy);font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -186,7 +190,7 @@ section.block h2{font-size:clamp(25px,6vw,36px);line-height:1.12;margin:0 0 10px
 .svc p{margin:0 0 12px;color:#3d4460;font-size:15px;line-height:1.5}
 .svc ul{margin:0 0 14px;padding-left:20px;font-size:15px;color:#3d4460}
 .svc li{margin-bottom:3px}
-.svc .go{margin-top:auto;align-self:flex-start;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:9px 16px;font:inherit;font-size:14px;font-weight:800;font-style:italic;cursor:pointer}
+.svc .go{margin-top:auto;align-self:stretch;text-align:center;min-height:44px;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:9px 16px;font:inherit;font-size:14px;font-weight:800;font-style:italic;cursor:pointer}
 .svc .go:hover{background:var(--navy-2)}
 .svc-more{display:grid;gap:12px;grid-template-columns:1fr 1fr}
 .svc-more .svc{padding:14px}
@@ -202,8 +206,8 @@ section.block h2{font-size:clamp(25px,6vw,36px);line-height:1.12;margin:0 0 10px
 .about h2{color:#fff!important}
 .about p{opacity:.94;margin:0 0 12px}
 .about-grid{display:grid;gap:22px}
-.about-text{text-align:center}
-.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;list-style:none;padding:0;margin:16px 0 0}
+.about-text{text-align:left}
+.chips{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px;list-style:none;padding:0;margin:16px 0 0}
 .chips li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
 .chips li::before{content:"✓";color:var(--amber);margin-right:6px}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
@@ -230,7 +234,8 @@ section.block h2{font-size:clamp(25px,6vw,36px);line-height:1.12;margin:0 0 10px
 
 footer{background:var(--navy-2);color:#cfd8e6;font-size:14px;padding:28px 0 96px}
 footer a{color:#fff}
-footer .cols{display:grid;gap:18px;text-align:center}
+footer .cols{display:grid;gap:18px;grid-template-columns:1fr 1fr;text-align:left}
+footer .cols > :first-child{grid-column:1/-1}
 footer h3{color:#fff;font-size:15px;margin:0 0 6px}
 footer p{margin:0 0 4px}
 .foot-logo{display:inline-block;background:#fff;border-radius:12px;padding:8px 12px;margin-bottom:10px}
@@ -287,7 +292,8 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
   .about .raul-fig{width:210px}
   .about-text{text-align:left}
   .chips{justify-content:flex-start}
-  footer .cols{grid-template-columns:2fr 1fr 1fr;text-align:left}
+  footer .cols{grid-template-columns:2fr 1fr 1fr}
+  footer .cols > :first-child{grid-column:auto}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -429,21 +435,21 @@ dialog::backdrop{background:rgba(1,40,95,.55)}
 
     <div class="svc-main" aria-label="Principais serviços">
       <article class="svc" id="licenciamento">
-        <h3 class="display">Licenciamento 2026 e CRLV-e</h3>
-        <p>O CRLV-e só é liberado com IPVA, multas e taxas em dia. O Raul verifica as pendências, emite as guias na ordem correta e entrega o documento digital.</p>
-        <ul class="tags"><li>Licenciamento atrasado</li><li>Emissão do CRLV-e</li><li>Veículos de outros estados</li></ul>
+        <h3 class="display">Licenciamento 2026</h3>
+        <p>O CRLV-e só é liberado com IPVA, multas e taxas em dia. O Raul verifica as pendências e emite o documento.</p>
+        <ul class="checks"><li>Licenciamento atrasado</li><li>Emissão do CRLV-e</li><li>Veículos de outros estados</li></ul>
         <button class="go" type="button" data-svc="licenciamento">Solicitar licenciamento</button>
       </article>
       <article class="svc" id="ipva">
         <h3 class="display">IPVA 2026 SP</h3>
-        <p>Consulta do valor pela placa, pagamento à vista ou parcelado e regularização de IPVA atrasado ou inscrito em dívida ativa.</p>
-        <ul class="tags"><li>Consulta pela placa</li><li>IPVA atrasado</li><li>Parcelamento</li></ul>
+        <p>Consulta do valor pela placa e pagamento à vista ou parcelado, conforme o calendário da Fazenda.</p>
+        <ul class="checks"><li>Consulta pela placa</li><li>IPVA atrasado e dívida ativa</li><li>Parcelamento</li></ul>
         <button class="go" type="button" data-svc="ipva">Regularizar IPVA</button>
       </article>
       <article class="svc" id="multas">
-        <h3 class="display">Consulta de multas e recursos</h3>
-        <p>Consulta de multas no Detran-SP, nas prefeituras e nas rodovias, com orientação sobre recursos e pontuação na CNH.</p>
-        <ul class="tags"><li>Consulta pela placa</li><li>Recurso de multa</li><li>Indicação de condutor</li></ul>
+        <h3 class="display">Consulta de multas</h3>
+        <p>Multas do Detran-SP, das prefeituras e das rodovias, com orientação sobre pontos na CNH.</p>
+        <ul class="checks"><li>Consulta pela placa</li><li>Recurso de multa</li><li>Indicação de condutor</li></ul>
         <button class="go" type="button" data-svc="multas">Consultar multas</button>
       </article>
     </div>
